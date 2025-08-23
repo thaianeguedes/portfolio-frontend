@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thaiane Guedes</title>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/icon.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <!-------------------- SIDEBAR----------------------------->
+        <aside class="sidebar " data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img class="avatar" src="./images/pfp.png" alt="avatar" width="80">
+                </figure>
+
+                <div class="info-content">
+                    <h1 class="name" title="ThaianeGuedes">Thaiane Guedes</h1>
+                    <p class="title">Desenvolvedora Frontend</p>
+                </div>
+
+                <button class="info-more-btn" data-sidebar-btn>
+                    <span>Mostrar Contatos</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info-more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+
+                            <a href="mailto:thaianeguedes471@gmail.com" class="contact-link">thaianeguedes471@gmail.com</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Celular</p>
+
+                            <a href="#" class="contact-link">+55 (79) 99138-9884</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Aniversário</p>
+
+                            <time datetime="1982-06-23">28 de março, 2002</time>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Localização</p>
+
+                            <address>Aracaju-se, Brasil</address>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+
+                <ul class="social-list">
+                    <li class="social-item"><a href="https://github.com/thaianeguedes" class="social-link"><ion-icon name="logo-github"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://www.linkedin.com/in/thaianeguedes/" class="social-link"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                    <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" data-nav-link>Sobre</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Resumo</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfólio</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Contato</button></li>
+                </ul>
+            </nav>
+
+            <!--------------------SOBRE-------------------------->
+            <article class="about active" data-page="sobre">
+                <header>
+                    <h2 class="h2 article-title">Sobre mim
+                    </h2>
+                </header>
+
+                <section class="about-text">
+                   <p>Sou desenvolvedora frontend em formação, com foco em criar interfaces limpas, funcionais e agradáveis. Estou constantemente aprimorando minhas habilidades em JavaScript, React e design UI/UX, buscando unir tecnologia e experiência do usuário de forma inteligente.</p> <p>Como estudante de Engenharia de Software, tenho me dedicado a desenvolver projetos práticos que reforçam minha base técnica e criativa. Estou construindo meu portfólio com o objetivo de entregar aplicações web que sejam bem estruturadas, responsivas e visualmente coerentes. Meu interesse por design e desenvolvimento anda lado a lado com meu desejo de evoluir como profissional fullstack no futuro.</p>
+                </section>
+
+                <section class="service">
+                    <h3 class="h3 service-title">Habilidades</h3>
+
+                    <ul class="service-list">
+                        
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./images/hands-on.svg" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Design de Interfaces</h4>
+                                <p class="service-item-text"> interfaces funcionais e esteticamente agradáveis com foco em usabilidade, utilizando ferramentas como Figma e princípios de UI/UX modernos.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./images/development.svg" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Desenvolvimento Frontend</h4>
+                                <p class="service-item-text">Desenvolvo aplicações web modernas, focando em estética, clareza e uma boa experiência para o usuário.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./images/setting.svg " alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Integrações</h4>
+                                <p class="service-item-text">Consumo e integração de APIs RESTful, além de conhecimento básico em desenvolvimento backend para soluções fullstack.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./images/connection.svg" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Controle de Versionamento</h4>
+                                <p class="service-item-text"> Gerenciamento de repositórios, criação e manutenção de branches, garantindo colaboração eficiente em equipes de desenvolvimento.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+            
+
+            <!----------------------RESUMO-------------------------->
+            <article class="resume " data-page="resumo">
+                <header>
+                    <h2 class="h2 article-title">Resumo</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Educação</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Engenharia de Software </h4>
+                            <span>2024 - 2027 — Estácio</span>
+                            <p class="timeline-text">Ao longo da graduação, aprofundo conhecimentos em programação, algoritmos e desenvolvimento de sistemas escaláveis. Aplico conceitos em projetos práticos que simulam desafios reais, fortalecendo minha atuação como desenvolvedora fullstack.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Fullstack com node.js </h4>
+                            <span>2025 — Alura</span>
+                            <p class="timeline-text">Curso que me fez dominar a integração entre frontend e backend, trabalhando com APIs, bancos de dados e autenticação. Coloquei a mão na massa criando projetos que juntam React, TypeScript e Express na prática.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Design UX</h4>
+                            <span>2025 — Alura</span>
+                            <p class="timeline-text">Estudei os princípios de design centrado no usuário, focando em criar interfaces intuitivas e acessíveis. Esse conhecimento me ajuda a pensar na experiência e usabilidade, unindo estética e funcionalidade para entregar soluções mais eficazes.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Experiência</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Desenvolvedora Fullstack</h4>
+                            <span> Gerenciador de Produtos</span>
+                            <p class="timeline-text">Desenvolvi uma aplicação fullstack para otimizar o controle de estoque, usando Node.js, Express e Sequelize (SQLite) no backend, com validação em Zod. No frontend, implementei interface responsiva em React e Material UI, integrando via APIs REST. O sistema reduziu em 30% o tempo das operações e melhorou a organização dos dados.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Desenvolvedora Frontend</h4>
+                            <span>Landing Page Institucional</span>
+                            <p class="timeline-text">Criei uma landing page responsiva para empresa fictícia usando HTML, JavaScript e Tailwind CSS, com animações para melhorar a experiência do usuário. O projeto aumentou em 25% a taxa de conversão simulada e aprimorou a navegação em dispositivos móveis.
+</p></p>
+                        </li>
+
+                        
+                    </ol>
+                </section>
+
+                <section class="skill">
+                    <h3 class="h3 skills-title">Ferramentas</h3>
+
+                    <ul class="skills-list content-card">
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Javascript</h5>
+                                <data value="80">80%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">React</h5>
+                                <data value="70">50%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 50%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Node.js</h5>
+                                <data value="90">30%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 30%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Git</h5>
+                                <data value="90">40%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 40%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Typescript</h5>
+                                <data value="50">20%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 20%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <!--------------------PORTFÓLIO-------------------------->
+            <article class="portfolio " data-page="portfolio">
+                <header>
+                    <h2 class="h2 article-title">Portfolio</h2>
+                </header>
+
+                <section class="projects">
+                    <ul class="filter-list">
+                        <li class="filter-item"><button class="active" data-filter-btn>Todos</button></li>
+                        <li class="filter-item"><button data-filter-btn>Web Design</button></li>
+                        <li class="filter-item"><button data-filter-btn>Aplicativos</button></li>
+                        <li class="filter-item"><button data-filter-btn>Desenvolvimento web</button></li>
+                    </ul>
+
+                    <div class="filter-select-box">
+                        <button class="filter-select " data-select>
+                            <div class="select-value" data-select-value>Selecione a categoria</div>
+
+                            <div class="select-icon">
+                                <ion-icon name="chevron-down"></ion-icon>
+                            </div>
+                        </button>
+
+                        <ul class="select-list">
+                            <li class="select-item"><button data-select-item>Todos</button></li>
+                            <li class="select-item"><button data-select-item>Web Design</button></li>
+                            <li class="select-item"><button data-select-item>Aplicativos</button></li>
+                            <li class="select-item"><button data-select-item>Desenvolvimento web</button></li>
+                        </ul>
+                    </div>
+
+                    <ul class="project-list">
+                        <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+                            <a href= "https://bmicalculator-72dpnwyib-thaianeguedes-projects.vercel.app/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./images/IMC.png" alt="IMC" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Calculadora IMC</h3>
+                                <p class="project-category">Desenvolvimento web</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+                            <a href="#">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./images/PrevSolucoes.png" alt="orizon" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Financeiro</h3>
+                                <p class="project-category">Desenvolvimento web</p>
+                            </a>
+                        </li>
+
+                    </ul>
+                </section>
+            </article>
+
+            <!-------------------- CONTATO -------------------------->
+            <article class="contact " data-page="contato">
+                <header>
+                    <h2 class="h2 article-title">Contato</h2>
+                </header>
+
+                <section class="mapbox" data-mapbox>
+                    <figure>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d250652.11813299803!2d-37.26655387126879!3d-11.00562618675657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab04015be27cd%3A0x804434fd92ec3b36!2sAracaju%2C%20SE!5e0!3m2!1spt-BR!2sbr!4v1754878040376!5m2!1spt-BR!2sbr"
+                         width="400" height="300" loading="lazy"></iframe>
+                    </figure>
+                </section>
+
+                
+                <section class="contact-form">
+                    <h3 class="h3 form-title">Entre em Contato</h3>
+
+                    <form method="post" id="contact-form" class="form" data-form>
+                        <div class="input-wrapper">
+                            <input type="text" id="fullname" class="form-input" placeholder="Nome completo" required data-form-input>
+
+                            <input type="email" id="email" name="email" class="form-input" placeholder="Email" required data-form-input>
+                        </div>
+
+                      
+                        <textarea id="message" class="form-input" placeholder="Sua mensagem" required data-form-input=""></textarea>
+
+                        <button class="form-btn" type="submit" >
+                            <ion-icon name="paper-plane"></ion-icon>
+                            <span>Enviar mensagem</span>
+                        </button>
+                    </form>
+                </section>
+            </article>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
+
+<!---pega valores que o usuario digiotu, organiza em um objeto (fullname, email, messasge) e manda pro bacckend usando requisicao do tipo post. o backend recebe a requisicao, le os dados e usa o nodemailer pra enviar um email. -->
